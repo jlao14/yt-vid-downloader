@@ -16,5 +16,5 @@ Three libraries are required to run this application. These being 'pytubefix', '
 ## Setup & Installation
 1. **Clone the repository** to your local machine (or download the files directly).
 2. **Install the required library:** Open your terminal or command prompt and run the following command:
-   
-   pip install pytubefix / pip3 install pytubefix
+   ```bash
+   pip install pytubefix 
